@@ -1,4 +1,7 @@
-.git
-.github
+# 排除所有子文件夹（含 .git、.github 及其他所有二级目录）
+/*/
+
+# 排除根目录中不想公开的配置文件
 wrangler.jsonc
+.assetsignore
 README.md
